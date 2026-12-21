@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIverse-The World of AI</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        body{
+            height:100vh;
+           
+           
+        }
+        nav{
+            padding:20px ;
+
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            position:fixed;
+            top: 0;
+            left:0;
+            width:98%;
+           
+        }
+        ul{
+            display: flex;
+            align-items: center;
+            gap:12px;
+            list-style: none;
+            
+        }
+        a{
+            color:rgba(255, 255, 255, 0.879);
+            text-decoration: none;
+            font-size: medium;
+        }
+        div{
+            display:flex;
+            align-items: center;
+            gap:10px;
+        }
+        div img{
+            height:40px;
+            width:40px;
+        }
+        div h1{
+            color:white;
+        }
+        .section1{
+        height:100vh;
+            padding: 200px 10px 10px 100px;
+             background-image: url("home page.jpg");
+              background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: scroll;
+        }
+        .section1 h1{
+            color:white;
+            font-size: 50px;
+           
+        }
+        .section1 > p{
+              color:white;
+              
+        }
+        .ai{
+            display:flex;
+            gap:10px;
+        }
+        .a{
+            color:aquamarine;
+        }
+        .i{
+            color:rgb(189, 130, 214)
+        }
+        .btn{
+            padding:20px 30px;
+            border:2px ;
+            border-radius:20px;
+            color:black;
+            background: linear-gradient(to right,aquamarine, rgb(119, 173, 227), rgb(189, 130, 214));
+            text-decoration: none;
+        }
+        .section2{
+            background-color: #050B1A;
+            display:flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding:20px ;
+
+        }
+        .brainimg{
+            height:500px;
+            width:500px;
+            border:2px;
+            border-radius: 10px;
+        }
+        .exploreAI{
+            font-size: 50px;
+            display:flex;
+            align-items: center;
+            gap:10px;
+        }
+        .explore{
+            color:white;
+        }
+        .ai{
+            color:aquamarine;
+        }
+        .section2p{
+            color:#cbd5e1;
+        }
+        .section3{
+            padding:100px 10px;
+            display:flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background:linear-gradient(to bottom,#050B1A,rgb(19, 9, 95),#0e1d43);
+        }
+        .section3article{
+            color:#cbd5e1;
+        }
+        .section3h2{
+            font-size: 40px;
+            color:white;
+        }
+        .section4{
+            padding:20px 10px;
+            background: linear-gradient(to bottom,#0e1d43,#050B1A);
+            display:flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .AI{
+            height: 350px;
+            width: 400px;
+        }
+        .aitools{
+            color:rgb(195, 226, 252);
+            font-size: 40px;
+        }
+        .aitoolsp{
+            color: aliceblue;
+        }
+        .section5{
+            padding:10px 150px;
+              display:flex;
+            gap:50px;
+              background-color: #050B1A;
+              
+        }
+        .div{
+            padding:30px 45px;
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            
+            border-radius: 20px;
+            background-color:  #050B1A;
+            color: #cbd5e1;
+            border-top:2px solid rgb(63, 150, 238);
+            border-right:2px solid rgb(63, 150, 238);
+            
+        }
+        .logo{
+            height:70px;
+            width: 70px;
+            border: 4px;
+            border-radius: 10px;
+        }
+        .div h2{
+            color: white;
+        }
+        .section6{
+            padding:20px 40px;
+            background-color: black ;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            
+        }
+        .section6article>p{
+            color:#cbd5e1;
+        }
+        .appapp{
+            font-size: 40px;
+            color: white;
+        }
+        .appai{
+            font-size: 40px;
+            color:#1c7d84
+        }
+        .applicationimg{
+            height:400px;
+            width: 700px;
+        }
+        .section6h1{
+              display:flex;
+              gap:10px;
+              align-items: center;
+        }
+        .section7{
+            padding:20px 180px;
+            background-color: black;
+            display:flex;
+            align-items: center;
+            gap:50px;
+
+        }
+        .section7div{
+            border-radius: 20px;
+            background-color: #0e1d43;
+            color:white;
+            display: flex;
+            flex-direction: column;
+            height:270px;
+            width: 200px;
+            border-bottom:2px solid #079dcf; ;
+        }
+        .divimg{
+            width: 200px;
+            height:120px;
+            border-top-left-radius:20px ;
+            border-top-right-radius: 20px;
+        }
+        .section7p{
+            color:#cbd5e1;
+        }
+        .divflex{
+            padding:3px 0px 0px 0px;
+            display:flex;
+            flex-direction: column;
+        }
+        .section8{
+            height:80vh;
+            background-image: url(futureai.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            color:white;
+            display:flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .futureai{
+            display:flex;
+            gap:20px;
+            font-size: 45px;
+        }
+        .future{
+            color:azure;
+        }
+        .fai{
+            color:#14958c
+        }
+        .section9{
+           height:100vh;
+            background-image: url(ai\ world.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            gap:450px;
+            align-items: center;
+
+        }
+        .section9div{
+            padding:25px;
+            color:#cbd5e1;
+            display:flex;
+            flex-direction: column;
+            border:2px solid  rgb(63, 150, 238);
+          
+            border-radius: 10px;
+           
+         
+        }
+       .section9p{
+           color:white; 
+           font-size: 45px;
+        }
+        .section9hp{
+            color:#079dcf;
+            font-size: 45px;
+        }
+        .section9h{
+            height:60px;
+            display:flex;
+            align-items: center;
+            gap:10px;
+            padding:0px 0px 20px;
+        }
+        .section9content{
+            display: flex;
+            flex-direction: column;
+        }
+        .section9content>h2{
+                   color:#079dcf;
+        }
+        .section10{
+            height:80vh;
+            background-image: url(PLANE\ BACKGROUND.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            padding:40px 20px;
+           
+        }
+        .formdiv{
+            width:250px;
+            height:400px;
+             padding:15px 15px;
+              border-bottom:3px solid  rgb(52, 92, 152);
+           border-right:2px solid  rgb(52, 92, 152);
+           border-top:2px solid  rgb(74, 47, 125);
+           border-left:2px solid  rgb(74, 47, 125);
+              
+            border-radius: 7px;
+        }
+        .form{
+            height:400px;
+            width:320px;
+                     
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+           
+            
+        }
+        .input{
+            width:200px;
+            color:#cbd5e1;
+            background-color: rgba(25,35,70,0.5);
+           border-bottom:3px solid  rgb(52, 92, 152);
+           border-right:3px solid  rgb(52, 92, 152);
+           border-top:3px solid  rgb(74, 47, 125);
+           border-left:3px solid  rgb(74, 47, 125);
+          padding:15px;
+          border-radius: 5px;
+        }
+        .contantdiv{
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            
+            color:#dceeff;
+        }
+        .section10h{
+          display: flex;
+          gap:10px;
+          color:white;
+          font-size: 45px;
+          display: flex;
+          align-items: center;
+         
+        }
+        .us{
+           color:#5288ce;
+        }
+        .section10div{
+            display: flex;
+            flex-direction: column;
+            gap:20px;
+        }
+        .contantdiv2{
+            display:flex;
+            flex-direction: column;
+            align-items: start;
+           gap:30px;
+        }
+        .logodiv{
+           
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            color:#dceeff;
+            text-decoration: none;
+            
+        }
+        .contactlogo{
+            border:2px;
+            border-radius: 6px;
+            height:50px;
+            width: 50px;
+
+        }
+        .send{
+           
+            background: linear-gradient(to right, rgb(95, 211, 172), rgb(90, 146, 202), rgb(169, 101, 198));
+            color:white;
+        }
+        .section10box{
+            height:500px;
+            width: 800px;
+           
+             display: flex;
+            justify-content: space-around;
+            align-items: center;
+            
+           border-radius: 10px;
+            border-bottom:3px solid  rgb(52, 92, 152);
+           border-right:3px solid  rgb(52, 92, 152);
+           border-top:3px solid  rgb(74, 47, 125);
+           border-left:3px solid  rgb(74, 47, 125);
+        }
+
+.input::placeholder {
+    color: #cbd5e1;
+    opacity: 1;
+}
+
+.footer {
+    background: linear-gradient(135deg, #080D1C, #111B35);
+    color: white;
+    padding: 40px 60px 20px;
+   
+}
+
+.footer-container {
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    gap: 30px;
+   
+}
+
+.footer-about {
+    display:flex;
+    flex-direction: column;
+    align-items: start;
+    width: 30%;
+}
+
+.footer-about h2 {
+    color: #60A5FA;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.footer-about h2 span {
+    color: #22D3EE;
+}
+
+.footer-about p {
+    color: #B8C5D9;
+    line-height: 1.7;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer h3 {
+    color: #22D3EE;
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #D1D5DB;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #22D3EE;
+    text-shadow: 0 0 8px #22D3EE;
+}
+
+.footer-bottom {
+    border-top: 1px solid #263650;
+    margin-top: 40px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #94A3B8;
+    font-size: 14px;
+}
+li a{
+     transition:0.3s;
+}
+li a:hover{
+    
+    color: #22D3EE;
+    text-shadow: 0 0 8px #22D3EE;
+
+
+}
+.div h2 a {
+    color:white;
+    display: inline-block;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+.div h2 a:hover{
+     color: #22D3EE;
+    text-shadow: 0 0 8px #22D3EE;
+
+}
+
+
+@media (max-width: 700px) {
+    .footer {
+        padding: 35px 25px 20px;
+    }
+
+    .footer-about {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <img src="AIverselogo.jpg" alt="AIverse logo">
+                <h1>AIverse</h1>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#explore">Explore </a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#applications">Applications </a></li>
+                <li><a href="#future">Future </a></li>
+                <li><a href="#about">About </a></li>
+                <li><a href="#contact">Contact </a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="section1" id="home">
+            <h1><b>Discover</b> the World of </h1>
+            <h1 class="ai"><p class="a">Artificial</p><p class="i">Intelligence</p></h1>
+            <br>
+            <br>
+            <p >Explore the fascinating world of AI,
+            discover powerful tools and <br>
+            learn how artificial intelligence is shaping our future.</p>
+        
+            
+            <br><br><br><br><br>
+            <a href="#explore" class="btn">Explore More</a>
+        </section>
+              
+  
+        
+        <section class="section2" id="explore">
+            <article >
+                <h1 class="exploreAI">
+                    <p class="explore">Explore</p><p class="ai">AI</p>
+                </h1>
+                <br>
+                <p class="section2p">Step into the world of intelligent technology and discover how <br>
+                    Artificial Intelligence is reshaping 
+                    the future. From <br>
+                    automating everyday tasks to solving complex global challenges,<br> 
+                    explore the tools, breakthroughs, and innovations transforming how we live, learn, and work.
+                
+                </p>
+            </article>
+            <article>
+                <img src="brain.png" alt="brain img" class="brainimg">
+            </article>
+        </section>
+        <section class="section3">
+            <article>
+                <img src="AIverse explore ai.jpg" alt="img" class="ai">
+            </article>
+            <article class="section3article">
+                <h2 class="section3h2">What is Artificial Intelligence?</h2>
+                <br>
+                <p>
+                    Artificial Intelligence (AI) is a branch of computer science focused on building <br>
+                    smart machines capable of performing tasks that typically require human intelligence.<br>
+                     By analyzing vast amounts of data, AI systems can recognize patterns, learn from experience,<br>
+                     understand natural language, and make informed decisions—helping humans work faster, smarter, and more efficiently.
+                </p>
+            </article>
+        </section>
+        <section class="section4" id="tools">
+            <article >
+                <h1 class="aitools">AI Tools</h1><br>
+                <p class="aitoolsp">Supercharge your daily workflow with next-generation AI <br>
+                tools built for writing, coding, design, and research. These intelligent<br>
+                 platforms automate repetitive task and spark creativity in seconds. <br>
+                 Explore top solutions that help you create faster and work smarter every day.</p>
+            </article>
+            <article>
+                <img src="AI.png" alt="img" class="AI">
+            </article>
+        </section>
+        <section class="section5">
+            
+            <div class="div">
+                <img src="chtgpt logo.png" alt="img" class="logo"><br>
+                <h2><a href="https://openai.com/index/chatgpt/" target="_blank" class="chatgpt">ChatGPT</a></h2>
+                <p>Get help with<br>
+                anything</p>
+            </div>
+            <div class="div"> 
+                <img src="google logo.png" alt="img" class="logo"><br>
+                <h2><a href="https://gemini.google.com/app" target="_blank">Gemini</a></h2>
+                <p>Search smarter<br>
+                With AI</p>
+            </div>
+            <div class="div">
+                 <img src="canva logo.png" alt="img" class="logo"><br>
+                <h2><a href="https://www.canva.in/" target="_blank">Canva</a></h2>
+                <p>Design effortlessly<br>
+                with AI</p>
+            </div>
+             <div class="div">
+                 <img src="copilot.png" alt="img" class="logo"><br>
+                <h2><a href="https://copilot.cloud.microsoft/" target="_blank">Copilot</a></h2>
+                <p>supercharge<br>
+                your work</p>
+            </div>
+           
+        </section>
+        <section class="section6" id="applications">
+            <article class="section6article">
+                <h1 class="section6h1"><p class="appapp">Application of</p><p class="appai">AI</p></h1>
+                <br>
+                <P>Discover how artificial intelligence transforms industries like healthcare,
+                    <br> finance, education, and software development through real-world use cases.<br>
+                    Explore practical examples of smart automation, predictive analytics, and<br>
+                     generative solutions solving complex everyday problems Gain clear insights
+                     <br> into how modern organizations build and scale intelligent systems to drive innovation and efficiency.</P>
+            </article>
+            <article>
+                <img src="application of ai.png" alt="img" class="applicationimg">
+            </article>
+        </section>
+        <section class="section7">
+            <div class="section7div">
+                <div>
+                    <img src="education.png" alt="img" class="divimg">
+                </div>
+                <div class="divflex">
+                    <h2>Education</h2>
+                    
+                     <p class="section7p">Personalized<br>
+                    learning & smart<br>
+                     classrooms.</p>
+                </div>
+            </div>
+             <div class="section7div">
+                <div>
+                    <img src="healthcare.png" alt="img" class="divimg">
+                </div>
+                <div class="divflex">
+                    <h2>Healthcare</h2>
+                    
+                     <p class="section7p">Easy diagnosis &
+                        <br>better treatment.
+                     </p>
+                </div>
+            </div>
+             <div class="section7div">
+                <div>
+                    <img src="banking.png" alt="img" class="divimg">
+                </div>
+                <div class="divflex">
+                    <h2>Banking</h2>
+                    
+                    <p class="section7p">Fraud detection &<br>
+                    smart finance.</p>
+                </div>
+            </div>
+             <div class="section7div">
+                <div>
+                    <img src="transportaion.png" alt="img" class="divimg">
+                </div>
+                <div class="divflex">
+                    <h2>Transportation</h2>
+                    
+                     <p class="section7p">Self-driving cars &
+                        <br>smart traffic.
+                     </p>
+                </div>
+            </div>
+        </section>
+        <section class="section8" id="future">
+            <article></article>
+           <article>
+             <h1 class="futureai"><p class="future">Future of</p><p class="fai">AI</p></h1>
+            <br>
+            <p>A smarter,more innovative, and more connected tomorrow <br>
+                starts with the power of Artificial Intelligence. <br>
+                By automating complex challenges and accelerating breakthroughs <br>
+                across industries, AI empowers people to achieve more than ever before. 
+                <br>Together, we are building a future where intelligent technology works <br>
+                seamlessly alongside human creativity.
+            </p>
+            </article>
+
+
+        </section>
+        <section class="section9" id="about">
+            <div></div>
+            <div class="section9div">
+                <h1 class="section9h"><p class="section9p">About</p><p class="section9hp">AIverse</p></h1>
+                
+                <div class="section9content">
+                <h3>Your guide to the world of Artificial Intelligence</h3>
+                <p>
+                 AIverse is a platform designed to educate,<br>
+                inspire and empower everyone to explore<br>
+                 the endless possibilities of AI.</p>
+                 
+                 <h2>Our Vision</h2>
+                 <p>To build a knowledge community<br>
+                and create a future where AIbenefits all.</p>
+                </div>
+            </div>
+            </section>
+             
+      
+        <section class="section10" id="contact">
+            
+            <div class="section10box">
+                <div class="section10div">
+                    <div class="contantdiv">
+                        <h1 class="section10h">
+                            <p class="contact">Contact</p>
+                            <p class="us">Us</p>
+                            
+                        </h1>
+                        <p>Have questions,suggestions or<br>
+                        want to collaborate?<br>
+                    We'd love hear from you!</p>
+                    </div>
+                    <br>
+                    <div class="contantdiv2">
+                        <div class="logodiv">
+                            <img src="logo mail.png" alt="img" class="contactlogo">
+                            <p>Email<br>
+                            <a href="mailto:sakshig5152@gmail.com" target="_blank">sakshig5152@gmail.com</a>
+                        </p>
+                        </div>
+                        <div class="logodiv">
+                            <img src="location logo.png" alt="img" class="contactlogo">
+                            <p>Location<br>
+                            <a href="https://www.google.com/maps/place/India" target="_blank">India</a></p>
+                        </div>
+                        <div class="logodiv">
+                            <img src="logo phone.png" alt="img" class="contactlogo">
+                            <p>Phone<br>
+                            <a href="tel:+918307614005" >+91 8307614005</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formdiv">
+                    <form class="form">
+                        <input name="name" type="text" placeholder="Name" class="input" required>
+                        
+                        <input name="Email" type="email" placeholder="Email" class="input" required>
+                       
+                        <input name="subject" type="text" placeholder="Subject" class="input" required>
+
+                        <textarea name="message" placeholder="Your Message" rows="5" cols="20" class="input" required></textarea>
+                       
+
+                        <button type="submit" class="input send">Send Message</button>
+                        
+                    </form>
+                </div>
+            </div>
+            
+
+         </section>
+            
+        </section>
+    </main>
+    <footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>AIverse<span>.</span></h2>
+            
+            <p>
+                Exploring the future of Artificial Intelligence.
+                Discover how AI is transforming our world
+                and shaping tomorrow.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore AI</a>
+            <a href="#tools">AI Tools</a>
+            <a href="#applications">Applications</a>
+            <a href="#future">Future of AI</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Explore More</h3>
+            <p>Learn. Explore. Innovate.</p>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 AIverse | The World of AI</p>
+        <p>Designed with curiosity and innovation.</p>
+    </div>
+</footer>
+</body>
+</html>
